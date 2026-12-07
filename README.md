@@ -1,26 +1,71 @@
 # VantageTrack — Real-Time Object Detection & Multi-Object Tracking System
 
-VantageTrack is a complete AI-powered object detection, multi-object tracking, trajectory visualization, virtual line counting, and real-time analytics platform.
+# VantageTrack
+### AI-Powered Real-Time Object Detection & Tracking
 
-It ships with:
-1. **Interactive Real-Time Web Dashboard (`src/`)** — Runs live neural object detection (`TensorFlow.js` + `COCO-SSD` on WebGL GPU with CPU fallback) directly in the browser on live webcams, uploaded videos (MP4/MOV/WebM/AVI), and test camera feeds, paired with native implementations of **ByteTrack**, **Deep SORT**, and **SORT**.
-2. **Modular Python OpenCV / YOLO Pipeline (`python_vision/`)** — Full Python 3.10+ backend supporting **Ultralytics YOLOv8 / YOLO11**, optional **Faster R-CNN ResNet50 FPN v2**, **SORT**, **Deep SORT**, and **ByteTrack** with automatic CUDA GPU acceleration and CPU fallback.
+VantageTrack is an intelligent computer vision platform designed to transform visual data into actionable insights through real-time object detection, identification, tracking, and analysis.
 
----
+The platform focuses on processing visual inputs to recognize multiple objects, monitor their movement, and present meaningful information through an intuitive visual interface.
+
+<img width="1672" height="941" alt="VantageTrack_ Neon Vision Dashboard" src="https://github.com/user-attachments/assets/dbfc4d41-7f21-49db-8a1b-ab24e6b9ac8c" />
+
 
 ## Key Features
 
-- **Real-Time Multi-Source Video Input**: Live webcam switching, drag-and-drop video file upload (MP4, MOV, WebM, AVI) with seekable timeline & playback speed, plus instant photorealistic PTZ test feeds.
-- **Selectable Tracking Algorithms**:
-  - **ByteTrack**: Two-stage Kalman association using both high- and low-confidence detections to maintain IDs across temporary occlusion.
-  - **Deep SORT**: 7-state Kalman Filter fused with spatial visual appearance cosine distance and an age matching cascade.
-  - **SORT**: Low-latency Linear Kalman Filter + exact Hungarian IoU linear sum assignment.
-- **Interactive Virtual Counting Line**: Drag endpoints `A` and `B` directly on the video canvas to count directional **Entries** and **Exits** with per-track debouncing.
-- **Analytics & Exports**: Live FPS and inference latency charts, category-wise unique counts, PNG screenshot capture, processed video recording (`MediaRecorder` / `cv2.VideoWriter`), CSV detection log export, and persistent Detection History.
+### 1. Real-Time Object Detection
+- Detect and identify objects from visual inputs.
+- Visualize detected objects using bounding boxes.
+- Display object categories and confidence information where supported.
+- Process video-based detection workflows.
 
----
+### 2. Multi-Object Tracking
+- Track multiple detected objects.
+- Maintain object identities across video frames where supported.
+- Visualize object movement and trajectories.
+- Monitor object movement patterns.
+
+### 3. Live Video Processing
+- Support video-based computer vision workflows.
+- Visualize detection results.
+- Monitor processed video frames.
+- Enable real-time monitoring where supported by the implementation.
+
+### 4. Analytics and Visualization
+- Present detection-related information.
+- Display object distribution and detection summaries.
+- Visualize trends using charts and graphical elements.
+- Provide an organized monitoring interface.
+
+### 5. Intelligent Monitoring
+- Support visual monitoring workflows.
+- Help analyze traffic and pedestrian movement.
+- Provide a foundation for smart surveillance and intelligent city applications.
+
+## Potential Applications
+
+- Smart Traffic Monitoring
+- Vehicle Detection and Analysis
+- Pedestrian Monitoring
+- Smart City Infrastructure
+- Public-Space Monitoring
+- Crowd Movement Analysis
+- Computer Vision Research
+
+<img width="1130" height="444" alt="Screenshot 2026-12-07 at 12 55 55 PM" src="https://github.com/user-attachments/assets/f5d63c91-000a-4a35-b62e-3781e5869e98" />
+
+
+## Project Vision
+
+VantageTrack aims to make intelligent visual monitoring more accessible by combining computer vision, object recognition, tracking technologies, and meaningful data visualization into a unified platform.
+
+**VantageTrack — See More. Track Smarter. Think Beyond.**
+
+
 
 ## Project Architecture
+
+<img width="458" height="157" alt="Screenshot 2026-12-07 at 12 56 29 PM" src="https://github.com/user-attachments/assets/d8c84ad5-fcd1-49d2-938e-1f127f3b1a77" />
+
 
 ```text
 ├── src/
@@ -43,6 +88,7 @@ It ships with:
 ├── requirements.txt             # Python 3.10+ dependencies
 └── README.md
 ```
+<img width="359" height="146" alt="Screenshot 2026-12-07 at 1 05 58 PM" src="https://github.com/user-attachments/assets/071f95d0-b573-4f1c-a8cd-389fad825f31" />
 
 ---
 
