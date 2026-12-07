@@ -1,0 +1,6 @@
+{
+  "name": "VantageTrack",
+  "description": "Real-time AI object detection, multi-object tracking (SORT, Deep SORT, ByteTrack), virtual line counting, and computer vision analytics dashboard.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
